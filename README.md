@@ -1,50 +1,26 @@
-<div align="center">
-  
-# 🌙 About "Reamıng"
-  
-</div>
+<img src="./assets/midnight.svg" width="100%" alt="Reamıng — Turning Caffeine into Dreams.">
 
-<div align="center"><a><b>Turning Caffeine into Dreams.</b></a></div><br>
+I solve puzzles in Python. Right now I’m working on getting a red car out of a traffic jam.
 
-<!-- <table border="0" align="center" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="center" valign="middle">
-      <img src="https://github-stats-extended.vercel.app/api?username=144Dream1ng&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&bg_color=30,DFDCE7,E8EFFA&title_color=74799B&text_color=74799B" 
-           height="315" 
-           alt="GitHub Stats" >
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/638687f6-6ca3-4bd6-ae2f-82246c3f3f95" 
-           width="315" 
-           height="315" 
-           style="display: block;" 
-           alt="Character" >
-    </td>
-  </tr>
-</table>
+### Rush Hour · In progress
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=144Dream1ng&bg_color=DFDCE7&color=74799B&line=74799B&point=E8EFFA&area=true&hide_border=true" width="98.5%">
-</p> -->
+Can a formula learned from solved puzzles help A* explore fewer boards? I’m comparing hand-written heuristics with a neural network and formulas found through symbolic regression.
 
-## 🛠 Tech Stack
+### Selected projects
 
-### 💻 Software & GUI
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/> <img src="https://img.shields.io/badge/Nextcord-5865F2?style=flat-square&logo=Discord&logoColor=white"/> <img src="https://img.shields.io/badge/Tkinter-000000?style=flat-square"/> <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=Qt&logoColor=white"/>
+**[EvoSR](https://github.com/144Dream1ng/EvoSR)** · Symbolic regression  
+I tried to predict how common a gene variant would become in sticklebacks. Repeating the last observation gave the lowest mean absolute error across three held-out years. [Read the results ↗](https://github.com/144Dream1ng/EvoSR/blob/main/REPORT.md)
 
-### 🤖 Hardware & Game
-<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=Arduino&logoColor=white"/> <img src="https://img.shields.io/badge/Gpiozero-C51A4A?style=flat-square&logo=RaspberryPi&logoColor=white"/> <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=GodotEngine&logoColor=white"/>
+<a href="https://github.com/144Dream1ng/EvoSR/blob/main/artifacts/loberg.csv"><picture><source media="(max-width: 640px)" srcset="./assets/loberg-mobile.svg"><img src="./assets/loberg.svg" width="100%" alt="Loberg Lake sticklebacks — the freshwater Eda allele rose from 47.9% in 1992 to 94.1% in 2010. View all ten observations."></picture></a>
 
-### 📊 Data & Tools
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=SQLite&logoColor=white"/> <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=JSON&logoColor=white"/> <img src="https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=VisualStudioCode&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white"/>
+**[DeepAndWide](https://github.com/144Dream1ng/DeepAndWide/blob/main/main.py)** · Neural networks  
+Should a network be wider or deeper? I wrote a Fashion-MNIST experiment that tests 48 combinations of width and depth, each with three random seeds.
 
 ---
 
-<div align="right">
-  <a href="mailto:144d.reaming@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-144d.reaming@gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white"/>
-  </a>
-  <a href="https://discord.gg/xYwSE9ZB">
-    <img src="https://img.shields.io/badge/Discord-d.ream1ng-5865F2?style=flat-square&logo=Discord&logoColor=white"/>
-  </a>
-</div>
+<p align="center">
+  <code>Python</code> &nbsp; <code>PyTorch</code> &nbsp; <code>TensorFlow</code> &nbsp; <code>PySR</code>
+</p>
+<p align="center">
+  <a href="mailto:144d.reaming@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://discord.gg/xYwSE9ZB">Discord</a> &nbsp; d.ream1ng
+</p>
